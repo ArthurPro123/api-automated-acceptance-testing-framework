@@ -72,8 +72,8 @@ public class BookingApiStepDefs {
     @Given("I have booking details")
     public void prepareBookingDetails() {
         BookingDates dates = new BookingDates(
-            LocalDate.of(2021, 1, 1),
-            LocalDate.of(2021, 1, 3)
+            LocalDate.of(2028, 1, 1),
+            LocalDate.of(2028, 1, 3)
         );
 
         this.bookingPayload = new Booking(
