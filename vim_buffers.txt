@@ -1,9 +1,0 @@
-src/test/java/com/codesn/atdd/stepdefinitions/BookingReportsStepDefs.java
-src/test/java/com/codesn/atdd/RunCucumberTest.java
-src/test/resources/features/BookingReports.feature
-src/test/java/com/codesn/BookingApiIT.java
-src/test/java/com/codesn/requests/BookingApi.java
-src/test/java/com/codesn/requests/BaseApi.java
-src/test/java/com/codesn/atdd/stepdefinitions/BookingApiStepDefs.java
-src/test/resources/features/BookingApi.feature
-private/README.TXT
